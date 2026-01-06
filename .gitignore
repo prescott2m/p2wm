@@ -1,0 +1,4 @@
+p2wm
+*.o
+compile_commands.json
+.cache
